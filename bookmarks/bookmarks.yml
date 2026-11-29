@@ -14,6 +14,18 @@ tags:
   - websocket
 
 bookmarks:
+  - title: Shodan
+    description: |
+        A search engine for Internet-connected devices rather than
+        websites. It crawls publicly reachable services and indexes
+        their banners (software, versions, open ports), so you can
+        find exposed servers, cameras and industrial systems, or
+        check which of your own hosts are visible from the Internet.
+    tags: [Tools]
+    links:
+      - text: Website
+        url: https://www.shodan.io
+
   - title: microservices.io
     description: |
         Chris Richardson's site (he's the author of Microservices
